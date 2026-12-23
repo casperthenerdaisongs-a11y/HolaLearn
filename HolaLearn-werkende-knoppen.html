@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#58b368">
+<title>HolaLearn — Spaans leren</title>
+<style>
+:root{--g:#58b368;--gd:#328b49;--bg:#f4faf5;--ink:#203128;--muted:#718078;--line:#e2ece4;--soft:#eaf6ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.layout{min-height:100vh;display:grid;grid-template-columns:230px 1fr}.sidebar{background:white;border-right:1px solid var(--line);padding:22px 15px;display:flex;flex-direction:column;gap:24px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:21px}.logo{background:var(--g);color:white;width:40px;height:40px;border-radius:13px;display:grid;place-items:center;font-size:24px}.nav{display:grid;gap:6px}.nav button,.mobile button{border:0;background:transparent;text-align:left;padding:12px;border-radius:12px;color:#526259;font-weight:650}.nav button.active,.nav button:hover,.mobile button.active{background:var(--soft);color:var(--gd)}.streak{margin-top:auto;background:#fff8e4;border:1px solid #f1e4b7;padding:13px;border-radius:14px}.main{width:100%;max-width:1100px;margin:auto;padding:28px clamp(15px,4vw,48px) 70px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px;gap:12px}.eyebrow{font-size:12px;letter-spacing:1px;font-weight:800;color:var(--gd)}h1{font-size:clamp(27px,4vw,38px);letter-spacing:-1px;margin:3px 0}.muted{color:var(--muted)}.profile{background:white;border:1px solid var(--line);padding:8px 13px;border-radius:30px;font-weight:750}.hero{background:linear-gradient(120deg,#e7f5e9,#f8fcf8);border:1px solid #d5ead9;padding:24px;border-radius:20px;display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:18px}.hero h2{margin:5px 0;font-size:24px}.hero p{margin:0;color:var(--muted)}.hero .big{font-size:50px}.grid{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:19px;margin-bottom:16px}.section-title{font-size:19px;margin:0 0 14px}.btn{border:0;background:var(--g);color:white;padding:12px 17px;border-radius:12px;font-weight:800;box-shadow:0 3px 0 var(--gd)}.btn.secondary{background:var(--soft);color:var(--gd);box-shadow:none}.btn.outline{background:white;color:var(--muted);border:1px solid var(--line);box-shadow:none}.btn:disabled{opacity:.5}.full{width:100%}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#f8fbf8;border:1px solid var(--line);border-radius:12px;padding:12px}.stat b{font-size:22px;display:block}.stat small{color:var(--muted)}.progress{height:9px;border-radius:20px;background:#eaf0eb;overflow:hidden}.progress span{height:100%;display:block;background:var(--g)}.lesson-list{display:grid;gap:9px}.lesson{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:12px}.lesson-icon{width:42px;height:42px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:20px}.lesson-info{flex:1;min-width:0}.lesson-info small{display:block;color:var(--muted)}.pill{font-size:11px;background:var(--soft);color:var(--gd);font-weight:800;padding:4px 8px;border-radius:20px}.page[hidden]{display:none!important}.question{font-size:23px;font-weight:800;margin:20px 0}.answers{display:grid;gap:9px}.answer{border:2px solid var(--line);border-radius:12px;background:white;padding:13px;text-align:left;font-weight:650}.answer.selected{border-color:var(--g);background:var(--soft)}.answer.good{border-color:var(--g);background:#e8f7e9}.answer.bad{border-color:#d77;background:#fff0f0}.feedback{padding:12px;border-radius:12px;margin:13px 0;font-weight:700}.feedback.good{background:#e9f7eb;color:#287a3b}.feedback.bad{background:#fff0f0;color:#a33}.word{font-size:29px;font-weight:850;text-align:center;margin:15px}.center{text-align:center}.input{width:100%;padding:12px;border:1px solid var(--line);border-radius:11px;background:white}.vocab-row,.setting{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.vocab-row:last-child,.setting:last-child{border:0}.mobile{display:none}.chatbox{background:#f7faf7;border-radius:13px;padding:12px;min-height:90px;margin:12px 0}.small{font-size:12px;color:var(--muted)}
+@media(max-width:760px){.layout{display:block}.sidebar{display:none}.main{padding:18px 14px 90px}.grid{grid-template-columns:1fr}.mobile{display:flex;position:fixed;z-index:5;bottom:0;left:0;right:0;background:white;border-top:1px solid var(--line);justify-content:space-around;padding:6px 2px env(safe-area-inset-bottom)}.mobile button{font-size:11px;text-align:center;padding:7px}.hero{padding:18px}.hero .big{font-size:40px}.card{padding:16px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">H</div> HolaLearn</div>
+ <nav class="nav" id="sideNav">
+  <button class="active" data-page="home">⌂　 Start</button><button data-page="learn">▣　 Leren</button><button data-page="words">▤　 Woorden</button><button data-page="speak">◖　 Spreken</button><button data-page="grammar">▧　 Grammatica</button><button data-page="progress">◷　 Voortgang</button><button data-page="settings">⚙　 Instellingen</button>
+ </nav>
+ <div class="streak">🔥 <b id="streakSide">0 dagen</b><div class="small">Je dagelijkse reeks</div></div>
+</aside>
+<main class="main">
+ <header class="top"><div><div class="eyebrow">JOUW TAALREIS</div><h1 id="title">¡Hola!</h1><div class="muted" id="subtitle">Klaar om Spaans te oefenen?</div></div><div class="profile" id="xpTop">0 XP</div></header>
+ <section class="page" id="page-home">
+  <div class="hero"><div><div class="eyebrow">JE VOLGENDE STAP</div><h2>Elke dag een beetje beter.</h2><p>Leer Spaans met korte, interactieve lessen.</p><br><button class="btn" data-action="continue">Begin met leren →</button></div><div class="big">🌎</div></div>
+  <div class="grid"><div><div class="card"><div style="display:flex;justify-content:space-between"><b>Dagelijks doel</b><span class="pill" id="goalText">0 / 20 XP</span></div><div class="progress" style="margin-top:12px"><span id="goalBar" style="width:0%"></span></div><p class="small">Verdien XP door lessen te voltooien.</p></div><h3 class="section-title">Jouw lessen</h3><div id="homeLessons" class="lesson-list"></div></div>
+  <div><div class="card"><h3 class="section-title">Jouw statistieken</h3><div class="stats"><div class="stat"><b id="statXp">0</b><small>XP</small></div><div class="stat"><b id="statDone">0</b><small>Lessen</small></div><div class="stat"><b id="statWords">28</b><small>Woorden</small></div></div></div><div class="card"><h3 class="section-title">Leertip</h3><p>💡 Spreek nieuwe woorden hardop uit. Herhaling helpt je ze te onthouden.</p><button class="btn secondary full" data-page="speak">Oefen uitspraak</button></div></div></div>
+ </section>
+ <section class="page" id="page-learn" hidden><div class="card"><h2 class="section-title">Kies een les</h2><div id="allLessons" class="lesson-list"></div></div></section>
+ <section class="page" id="page-lesson" hidden><div class="card"><button class="btn outline" data-page="learn">← Terug naar lessen</button><div class="progress" style="margin-top:18px"><span id="lessonBar" style="width:0%"></span></div><div class="eyebrow" id="lessonName" style="margin-top:22px">LES</div><div class="small" id="questionNo"></div><div class="question" id="question"></div><div id="answers" class="answers"></div><div id="feedback"></div><button class="btn full" id="checkAnswer" data-action="check" style="margin-top:16px">Controleer antwoord</button><button class="btn full" id="nextQuestion" data-action="next" hidden style="margin-top:16px">Volgende →</button></div></section>
+ <section class="page" id="page-words" hidden><div class="card"><h2 class="section-title">Woordenlijst</h2><input class="input" id="wordSearch" placeholder="Zoek een Spaans woord..."><div id="wordList"></div></div></section>
+ <section class="page" id="page-speak" hidden><div class="card center"><div class="eyebrow">UITSPRAAK TRAINEN</div><h2 class="section-title">Luister en spreek</h2><p class="muted">Luister naar het Spaanse woord en zeg het daarna zelf na.</p><div class="word" id="speakWord">Hola</div><div class="muted" id="speakMeaning">Hallo</div><div style="display:flex;justify-content:center;gap:9px;margin:18px 0"><button class="btn" data-action="say">🔊 Luister</button><button class="btn secondary" data-action="newWord">Nieuw woord ↻</button></div><button class="btn outline" data-action="mic">🎙️ Probeer te spreken</button><p id="speechResult" class="small"></p></div></section>
+ <section class="page" id="page-grammar" hidden><div class="card"><h2 class="section-title">Grammatica voor beginners</h2><div class="vocab-row"><div><b>Ser — zijn</b><div class="muted">Yo soy, tú eres, él/ella es</div></div><span class="pill">Werkwoord</span></div><div class="vocab-row"><div><b>Estar — zijn / zich bevinden</b><div class="muted">Yo estoy, tú estás, él/ella está</div></div><span class="pill">Werkwoord</span></div><div class="vocab-row"><div><b>El en la</b><div class="muted">El is mannelijk, la is vrouwelijk.</div></div><span class="pill">Lidwoord</span></div><div class="vocab-row"><div><b>Me llamo…</b><div class="muted">Ik heet…</div></div><span class="pill">Zin</span></div><div class="vocab-row"><div><b>Por favor / Gracias</b><div class="muted">Alsjeblieft / Dank je</div></div><span class="pill">Handig</span></div></div></section>
+ <section class="page" id="page-progress" hidden><div class="card"><h2 class="section-title">Jouw voortgang</h2><div class="stats"><div class="stat"><b id="pXp">0</b><small>XP</small></div><div class="stat"><b id="pDone">0</b><small>Lessen klaar</small></div><div class="stat"><b id="pStreak">0</b><small>Dagen reeks</small></div></div><h3 class="section-title" style="margin-top:22px">Cursus afgerond</h3><div class="progress"><span id="courseBar" style="width:0%"></span></div><p class="small" id="courseText">0 van 6 lessen</p><div id="badges"></div></div></section>
+ <section class="page" id="page-settings" hidden><div class="card"><h2 class="section-title">Instellingen</h2><div class="setting"><div><b>Dagelijks XP-doel</b><div class="small">Kies je dagelijkse doel</div></div><select class="input" style="width:110px" id="goalSelect"><option value="10">10 XP</option><option value="20">20 XP</option><option value="30">30 XP</option><option value="50">50 XP</option></select></div><div class="setting"><div><b>Voortgang wissen</b><div class="small">Begin opnieuw vanaf nul</div></div><button class="btn outline" data-action="reset">Wissen</button></div><p class="small">Je voortgang wordt op dit apparaat in deze browser bewaard.</p></div></section>
+</main></div>
+<nav class="mobile" id="mobileNav"><button class="active" data-page="home">⌂<br>Start</button><button data-page="learn">▣<br>Leren</button><button data-page="words">▤<br>Woorden</button><button data-page="speak">◖<br>Spreken</button><button data-page="progress">◷<br>Voortgang</button></nav>
+<script>
+"use strict";
+const lessons=[
+{title:"Begroetingen",icon:"👋",desc:"Hallo zeggen en afscheid nemen",qs:[["Wat betekent ¡Hola! ?",["Hallo","Dank je","Tot ziens"],0,"¡Hola! betekent hallo."],["Hoe zeg je 'goedemorgen'?",["Buenas noches","Buenos días","Adiós"],1,"Buenos días betekent goedemorgen."],["Wat betekent Adiós?",["Alsjeblieft","Goedemiddag","Tot ziens"],2,"Adiós betekent tot ziens."]]},
+{title:"Jezelf voorstellen",icon:"🙋",desc:"Vertel wie je bent",qs:[["Wat betekent Me llamo Casper?",["Ik woon in Casper","Ik heet Casper","Ik kom uit Casper"],1,"Me llamo betekent ik heet."],["Hoe vraag je 'Hoe heet je?'",["¿Cómo te llamas?","¿Dónde estás?","¿Qué hora es?"],0,"¿Cómo te llamas? betekent hoe heet je?"],["Wat betekent Mucho gusto?",["Tot morgen","Aangenaam","Geen probleem"],1,"Mucho gusto betekent aangenaam."]]},
+{title:"Beleefd zijn",icon:"🙏",desc:"Dank je en alsjeblieft",qs:[["Wat betekent Gracias?",["Dank je","Sorry","Hallo"],0,"Gracias betekent dank je."],["Hoe zeg je 'alsjeblieft'?",["Perdón","Por favor","De nada"],1,"Por favor betekent alsjeblieft."],["Wat betekent De nada?",["Graag gedaan","Goedenacht","Tot ziens"],0,"De nada betekent graag gedaan."]]},
+{title:"Getallen",icon:"🔢",desc:"Tel van één tot tien",qs:[["Wat is uno?",["Twee","Drie","Eén"],2,"Uno is één."],["Wat is cinco?",["Vijf","Zes","Vier"],0,"Cinco is vijf."],["Wat is diez?",["Acht","Tien","Negen"],1,"Diez is tien."]]},
+{title:"Eten en drinken",icon:"🍎",desc:"Woorden voor in een café",qs:[["Wat betekent agua?",["Brood","Water","Melk"],1,"Agua betekent water."],["Wat is pan?",["Brood","Kaas","Appel"],0,"Pan betekent brood."],["Wat betekent leche?",["Koffie","Thee","Melk"],2,"Leche betekent melk."]]},
+{title:"Op reis",icon:"🧳",desc:"Handige reiszinnen",qs:[["Wat betekent ¿Dónde está…?",["Hoeveel kost…?","Waar is…?","Wat is dit?"],1,"¿Dónde está…? betekent waar is…?"],["Hoe zeg je 'help'?",["Ayuda","Agua","Ahora"],0,"Ayuda betekent hulp."],["Wat betekent ¿Cuánto cuesta?",["Hoe laat is het?","Waar woon je?","Hoeveel kost het?"],2,"¿Cuánto cuesta? betekent hoeveel kost het?"]]}
+];
+const words=[["Hola","Hallo"],["Adiós","Tot ziens"],["Buenos días","Goedemorgen"],["Buenas tardes","Goedemiddag"],["Buenas noches","Goedenavond / goedenacht"],["Gracias","Dank je"],["Por favor","Alsjeblieft"],["De nada","Graag gedaan"],["Sí","Ja"],["No","Nee"],["Agua","Water"],["Pan","Brood"],["Leche","Melk"],["Casa","Huis"],["Amigo","Vriend"],["Amiga","Vriendin"],["Perro","Hond"],["Gato","Kat"],["Uno","Eén"],["Dos","Twee"],["Tres","Drie"],["Cuatro","Vier"],["Cinco","Vijf"],["Diez","Tien"],["Me llamo…","Ik heet…"],["¿Cómo estás?","Hoe gaat het?"],["Muy bien","Heel goed"],["Hasta luego","Tot later"]];
+const speakWords=[["Hola","Hallo"],["¿Cómo estás?","Hoe gaat het?"],["Buenos días","Goedemorgen"],["Muchas gracias","Heel erg bedankt"],["Hasta luego","Tot later"],["Me llamo","Ik heet"],["Por favor","Alsjeblieft"],["Estoy bien","Het gaat goed"]];
+let data;try{data=JSON.parse(localStorage.getItem("holalearn_data")||"{}")}catch(e){data={}}
+let state={xp:Number(data.xp)||0,done:Array.isArray(data.done)?data.done:[],streak:Number(data.streak)||0,last:data.last||"",goal:Number(data.goal)||20};
+let currentLesson=0,currentQuestion=0,selected=-1,answered=false,speakIndex=0;
+const $=id=>document.getElementById(id);
+function persist(){try{localStorage.setItem("holalearn_data",JSON.stringify(state))}catch(e){};updateStats()}
+function updateStats(){
+ $("xpTop").textContent=state.xp+" XP";$("statXp").textContent=state.xp;$("statDone").textContent=state.done.length;$("pXp").textContent=state.xp;$("pDone").textContent=state.done.length;$("pStreak").textContent=state.streak;$("streakSide").textContent=state.streak+" dagen";
+ $("goalText").textContent=Math.min(state.xp,state.goal)+" / "+state.goal+" XP";$("goalBar").style.width=Math.min(100,state.xp/state.goal*100)+"%";$("courseBar").style.width=state.done.length/lessons.length*100+"%";$("courseText").textContent=state.done.length+" van "+lessons.length+" lessen afgerond";
+}
+function renderLessons(){
+ const markup=lessons.map((l,i)=>`<div class="lesson"><div class="lesson-icon">${l.icon}</div><div class="lesson-info"><b>${i+1}. ${l.title}</b><small>${l.desc}</small></div>${state.done.includes(i)?'<span class="pill">✓ Klaar</span>':`<button class="btn secondary" data-lesson="${i}">Start</button>`}</div>`).join("");
+ $("homeLessons").innerHTML=markup;$("allLessons").innerHTML=markup;
+ $("badges").innerHTML=[["🌱","Eerste stap",state.done.length>=1],["📚","Drie lessen",state.done.length>=3],["🏆","Alle lessen",state.done.length>=6],["⭐","100 XP",state.xp>=100]].map(b=>`<div class="vocab-row"><b>${b[0]} ${b[1]}</b><span class="pill">${b[2]?"Behaald":"Nog niet"}</span></div>`).join("");
+}
+const pageTitles={home:["¡Hola!","Klaar om Spaans te oefenen?"],learn:["Leren","Kies een korte les."],words:["Woordenlijst","Bouw je woordenschat op."],speak:["Spreken","Oefen luisteren en uitspraak."],grammar:["Grammatica","Ontdek de basis van de taal."],progress:["Voortgang","Bekijk wat je al hebt geleerd."],settings:["Instellingen","Pas je leerervaring aan."],lesson:["Jouw les","Beantwoord de vragen en verdien XP."]};
+function showPage(name){
+ document.querySelectorAll(".page").forEach(p=>p.hidden=true);const section=$("page-"+name);if(section)section.hidden=false;
+ document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===name));
+ $("title").textContent=pageTitles[name][0];$("subtitle").textContent=pageTitles[name][1];
+ if(name==="words")renderWords();if(name==="progress"){renderLessons();updateStats()}if(name==="speak")renderSpeak();
+ window.scrollTo(0,0);
+}
+function startLesson(i){currentLesson=i;currentQuestion=0;showPage("lesson");showQuestion()}
+function showQuestion(){
+ const lesson=lessons[currentLesson],q=lesson.qs[currentQuestion];selected=-1;answered=false;
+ $("lessonName").textContent=lesson.title.toUpperCase();$("questionNo").textContent=`Vraag ${currentQuestion+1} van ${lesson.qs.length}`;$("lessonBar").style.width=currentQuestion/lesson.qs.length*100+"%";$("question").textContent=q[0];
+ $("answers").innerHTML=q[1].map((v,i)=>`<button class="answer" data-answer="${i}">${v}</button>`).join("");$("feedback").innerHTML="";$("checkAnswer").hidden=false;$("nextQuestion").hidden=true;
+}
+function chooseAnswer(i){if(answered)return;selected=i;document.querySelectorAll("[data-answer]").forEach((b,j)=>b.classList.toggle("selected",i===j))}
+function checkAnswer(){
+ if(selected<0){$("feedback").innerHTML='<div class="feedback bad">Kies eerst een antwoord.</div>';return}
+ answered=true;const q=lessons[currentLesson].qs[currentQuestion],correct=selected===q[2];
+ document.querySelectorAll("[data-answer]").forEach((b,i)=>{if(i===q[2])b.classList.add("good");else if(i===selected)b.classList.add("bad")});
+ if(correct){state.xp+=5;persist()}
+ $("feedback").innerHTML=`<div class="feedback ${correct?"good":"bad"}">${correct?"Goed gedaan! +5 XP":"Dat was niet juist."} ${q[3]}</div>`;$("checkAnswer").hidden=true;$("nextQuestion").hidden=false;
+ $("nextQuestion").textContent=currentQuestion===lessons[currentLesson].qs.length-1?"Les afronden ✓":"Volgende →";
+}
+function nextQuestion(){
+ if(currentQuestion<lessons[currentLesson].qs.length-1){currentQuestion++;showQuestion();return}
+ if(!state.done.includes(currentLesson)){state.done.push(currentLesson);state.xp+=10;const today=new Date().toDateString();if(state.last!==today){const yesterday=new Date();yesterday.setDate(yesterday.getDate()-1);state.streak=state.last===yesterday.toDateString()?state.streak+1:1;state.last=today}persist()}
+ renderLessons();showPage("progress");
+}
+function renderWords(){
+ const query=($("wordSearch").value||"").toLowerCase();
+ $("wordList").innerHTML=words.filter(w=>(w[0]+" "+w[1]).toLowerCase().includes(query)).map((w,i)=>`<div class="vocab-row"><b>${w[0]}</b><span class="muted">${w[1]}</span><button class="btn outline" data-say="${i}">🔊</button></div>`).join("")||'<p class="muted">Geen woorden gevonden.</p>';
+}
+function say(text){if(!("speechSynthesis"in window)){alert("Deze browser ondersteunt geen spraak.");return}const utterance=new SpeechSynthesisUtterance(text);utterance.lang="es-ES";speechSynthesis.cancel();speechSynthesis.speak(utterance)}
+function renderSpeak(){const w=speakWords[speakIndex%speakWords.length];$("speakWord").textContent=w[0];$("speakMeaning").textContent=w[1]}
+function nextSpeak(){speakIndex++;renderSpeak();$("speechResult").textContent=""}
+function listen(){
+ const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!Recognition){$("speechResult").textContent="Spraakherkenning is niet beschikbaar in deze browser. Gebruik de luisterknop en zeg het woord hardop.";return}
+ const rec=new Recognition();rec.lang="es-ES";rec.onresult=e=>$("speechResult").textContent="Je zei: "+e.results[0][0].transcript;rec.onerror=()=>$("speechResult").textContent="Microfoon niet beschikbaar. Controleer je browsertoestemming.";rec.start();
+}
+function reset(){if(!confirm("Alle opgeslagen voortgang wissen?"))return;state={xp:0,done:[],streak:0,last:"",goal:20};persist();renderLessons();$("goalSelect").value="20";showPage("home")}
+document.addEventListener("click",event=>{
+ const pageButton=event.target.closest("[data-page]");if(pageButton){showPage(pageButton.dataset.page);return}
+ const lessonButton=event.target.closest("[data-lesson]");if(lessonButton){startLesson(Number(lessonButton.dataset.lesson));return}
+ const answerButton=event.target.closest("[data-answer]");if(answerButton){chooseAnswer(Number(answerButton.dataset.answer));return}
+ const sayButton=event.target.closest("[data-say]");if(sayButton){say(words[Number(sayButton.dataset.say)][0]);return}
+ const action=event.target.closest("[data-action]")?.dataset.action;
+ if(action==="continue"){const next=lessons.findIndex((l,i)=>!state.done.includes(i));startLesson(next<0?0:next)}
+ if(action==="check")checkAnswer();if(action==="next")nextQuestion();if(action==="say")say($("speakWord").textContent);if(action==="newWord")nextSpeak();if(action==="mic")listen();if(action==="reset")reset();
+});
+$("wordSearch").addEventListener("input",renderWords);
+$("goalSelect").addEventListener("change",()=>{state.goal=Number($("goalSelect").value);persist()});
+function init(){ $("goalSelect").value=String(state.goal);updateStats();renderLessons();renderWords();renderSpeak();showPage("home") }
+init();
+</script>
+</body></html>
